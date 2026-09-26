@@ -11,7 +11,7 @@
     }
   },
   "scripts": {
-    "build": "prisma generate && tsc -p tsconfig.json",
+    "build": "node init && prisma generate && tsc -p tsconfig.json",
     "lint": "prisma format --check",
     "lint:fix": "prisma format",
     "prisma:generate": "prisma generate",

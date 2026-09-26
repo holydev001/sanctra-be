@@ -3,8 +3,6 @@ dist/
 coverage/
 .cache/
 .turbo/
-.env
-.env.*
 !.env.example
 *.log
 .DS_Store
@@ -17,3 +15,4 @@ coverage/
 packages/database/generated/
 *.db
 *.db-journal
+config.bat

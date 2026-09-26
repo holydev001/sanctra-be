@@ -9,9 +9,9 @@
     "pnpm": ">=11.19.0"
   },
   "scripts": {
-    "build": "pnpm -r --if-present build",
-    "dev:api": "pnpm --filter @sanctra/api start:dev",
-    "dev:worker": "pnpm --filter @sanctra/worker dev",
+    "build": "node init && pnpm -r --if-present build",
+    "dev:api": "node init && pnpm --filter @sanctra/api start:dev",
+    "dev:worker": "node init && pnpm --filter @sanctra/worker dev",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "infra:down": "docker compose -f infra/docker/docker-compose.yml down",

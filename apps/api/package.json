@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "nest build",
+    "build": "node init && nest build",
     "lint": "eslint src",
     "lint:fix": "eslint src --fix",
-    "start": "node dist/main.js",
-    "start:dev": "nest start --watch",
+    "start": "node init && node dist/main.js",
+    "start:dev": "node init && nest start --watch",
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit"
